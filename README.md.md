@@ -55,8 +55,11 @@ _Maven_
 **Application-properties**
 
 spring.datasource.url= jdbc:postgresql://localhost:5432/books 
+
 spring.datasource.username= bookman 
+
 spring.datasource.password= 123 
+
 spring.datasource.driver-class-name= org.postgresql.Driver
 
 spring.jpa.properties.hibernate.dialect= org.hibernate.dialect.PostgreSQLDialect
