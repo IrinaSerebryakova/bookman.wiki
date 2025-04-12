@@ -40,7 +40,7 @@ _Bootstrap_
 **Система сборки:**
 _Maven_
 
-**Требования к проекту**
+**Требования к проекту:**
 Разработать небольшой веб-сервис с авторизацией и возможностью управления списком книг.
 1. Авторизация по логину и паролю (можно in-memory, без регистрации)
 2. Добавлять, редактировать, удалять книги
@@ -52,7 +52,7 @@ _Maven_
 Документация REST API:
 [Bookman](http://localhost:8080/swagger-ui/index.html)
 
-**Application-properties**
+**Application-properties:**
 
 spring.datasource.url= jdbc:postgresql://localhost:5432/books 
 
