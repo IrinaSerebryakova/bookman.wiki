@@ -22,10 +22,10 @@ _Liquibase_
 _Git_
 
 **Библиотеки и фреймворки:**
-_Spring Boot_
-_Spring Web_
-_Spring MVC_
-_Spring Data JPA_
+_Spring Boot_,
+_Spring Web_,
+_Spring MVC_,
+_Spring Data JPA_,
 _Spring Security_
 
 **Тестирование API:**
