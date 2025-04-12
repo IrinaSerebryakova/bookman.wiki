@@ -52,7 +52,7 @@ _Maven_
 Документация REST API:
 [Bookman](http://localhost:8080/swagger-ui/index.html)
 
-**PostgreSQL**
+**application-properties**
 
 spring.datasource.url= jdbc:postgresql://localhost:5432/books
 
